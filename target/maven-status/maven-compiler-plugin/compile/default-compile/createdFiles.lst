@@ -1,0 +1,6 @@
+com\example\footballplayermanagement\Position.class
+com\example\footballplayermanagement\PlayerRepository.class
+com\example\footballplayermanagement\GlobalExceptionHandler.class
+com\example\footballplayermanagement\FootballPlayerManagementApplication.class
+com\example\footballplayermanagement\PlayerActivityEmailListener$1.class
+com\example\footballplayermanagement\Player.class
